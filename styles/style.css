@@ -1,1 +1,75 @@
-/* место для вашего кода */
+.header {}
+
+.header-menu {}
+
+.header-menu-item {}
+
+.header-menu-item-link {}
+
+.header-menu-item-link.active {}
+
+.logo {}
+
+.contacts {}
+
+.contacts-items {}
+
+.main {}
+
+.cover {}
+
+.title {}
+
+.description {}
+
+.description-text {}
+
+.make-bid-button {}
+
+.lots {}
+
+.lots-title {}
+
+.lots-cards {}
+
+.lots-card {}
+
+.lots-card.movie {}
+
+.lots-card.book {}
+
+.lots-card.picture {}
+
+.lots-card-link {}
+
+.article {}
+
+.more {}
+
+.about {}
+
+.about-logo {}
+
+.about-content {}
+
+.about-title {}
+
+.about-text {}
+
+.footer {}
+
+.footer-menu {}
+
+.footer-menu-item {}
+
+.footer-menu-item-link {}
+
+.footer-menu-item-link.active {}
+
+.socials {}
+
+.socials-items {}
+
+.socials-item {}
+
+.socials-icon {}
