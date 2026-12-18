@@ -1,16 +1,28 @@
 .header {
     padding: 92px 50px 96px;
+    display: grid;
+    grid-template-columns: 1fr min-content 1fr;
+    align-items:center;
 }
 
-.header-menu {}
+.header-menu {
+    font-size: 18px;
+    display: flex;
+    gap: 32px;
+    list-style: circle;
+}
 
-.header-menu-item {}
+.header-menu-item {
+    
+}
 
 .header-menu-item-link {}
 
 .header-menu-item-link.active {}
 
-.logo {}
+.logo {
+    width: 148px;
+}
 
 .contacts {}
 
