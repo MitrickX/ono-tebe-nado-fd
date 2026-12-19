@@ -44,20 +44,84 @@
     justify-self:end;
 }
 
-.main {}
+.main {
 
-.cover {
-    padding: 165px 50px 50px;
-    background: url("../images/cover.jpg") center / contain no-repeat;
 }
 
-.title {}
+.cover {
+    position: relative;
+    padding: 165px 50px 50px;
+    min-height: 757px;
+    background: url("../images/cover.jpg") center / cover no-repeat;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
 
-.description {}
+.overlay {
+    position: absolute;
+    inset: 0;
+    opacity: 0.6;
+    background-color: black;
+}
 
-.description-text {}
+.cover__title {
+    color: white;
+    position: relative;
+    z-index: 1;
+    text-transform: uppercase;
+    font-size: 100px;
+    letter-spacing: 0.3em;
+    line-height: 1.15;
+    display: flex;
+    gap: 20px;
+    flex-direction: column;
+}
 
-.make-bid-button {}
+.aligned-text {
+    display: block;
+}
+
+.aligned-text_left {
+    text-align: left;
+}
+
+.aligned-text_center {
+    text-align: center;
+}
+
+.aligned-text_right {
+    text-align: right;
+}
+
+.no-letter-spacing {
+    letter-spacing: 0;
+}
+
+.cover__description {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 22px;
+    color:white;
+}
+
+.cover__description-text {
+    text-transform: uppercase;
+    word-spacing: 18.5px;
+    line-height: 28px;
+}
+
+.bet-button {
+    background-color: transparent;
+    color: inherit;
+    border: 1px solid white;
+    text-transform: uppercase;
+    padding: 11px 31px;
+    line-height: 27px;
+}
 
 .lots {
     margin: 180px 24px 0;
