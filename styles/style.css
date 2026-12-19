@@ -44,10 +44,6 @@
     justify-self:end;
 }
 
-.main {
-
-}
-
 .cover {
     position: relative;
     padding: 165px 50px 50px;
@@ -127,30 +123,75 @@
     margin: 180px 24px 0;
 }
 
-.lots__heading {}
-
-.lots__card-list {}
-
-.lots__card-list-item {}
-
-.card-link {}
-
-.card {
-    padding: 48px 40px;
+.lots__heading {
+    font-weight: bold;
+    font-size: 40px;
+    text-transform: uppercase;
+    margin-bottom: 27px;
+    margin-left: 40px;
 }
 
-.lots__look-more-link {}
+.lots__card-list {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.lots__card-list-item {
+    min-height: 596px;
+    width: 334px;
+}
+
+.card-link {
+    display: block;
+    height: 100%;
+    text-decoration: none;
+}
+
+.card {
+    position: relative;
+    padding: 48px 40px;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    color: white;
+    line-height: 1.2;
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
 
 .card_type_film {
-    background: url("../images/card-lot-01.jpg") center / contain no-repeat;
+    background-image: url("../images/card-lot-01.jpg");
 }
 
 .card_type_book {
-    background: url("../images/card-lot-02.jpg") center / contain no-repeat;
+    background-image: url("../images/card-lot-02.jpg");
 }
 
 .card_type_picture {
-    background: url("../images/card-lot-03.jpg") center / contain no-repeat;
+    background-image: url("../images/card-lot-03.jpg");
+}
+
+.card__title {
+    z-index: 1;
+    font-size: 22px;
+    text-transform: uppercase;
+    text-decoration: underline;
+}
+.card__text {
+    z-index: 1;
+    font-size: 20px;
+}
+
+.lots__look-more-link {
+    font-size: 20px;
+    margin-top: 30px;
+    margin-left: 40px;
+    display: inline-block;
+    text-underline-offset: 4px;
 }
 
 .about {
