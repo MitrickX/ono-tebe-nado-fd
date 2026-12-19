@@ -127,31 +127,31 @@
     margin: 180px 24px 0;
 }
 
-.lots-title {}
+.lots__heading {}
 
-.lots-cards {}
+.lots__card-list {}
 
-.lots-card {
+.lots__card-list-item {}
+
+.card-link {}
+
+.card {
     padding: 48px 40px;
 }
 
-.lots-card.movie {
+.lots__look-more-link {}
+
+.card_type_film {
     background: url("../images/card-lot-01.jpg") center / contain no-repeat;
 }
 
-.lots-card.book {
+.card_type_book {
     background: url("../images/card-lot-02.jpg") center / contain no-repeat;
 }
 
-.lots-card.picture {
+.card_type_picture {
     background: url("../images/card-lot-03.jpg") center / contain no-repeat;
 }
-
-.lots-card-link {}
-
-.article {}
-
-.more {}
 
 .about {
     margin: 120px 24px 0;
