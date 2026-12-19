@@ -5,22 +5,29 @@
     align-items:center;
 }
 
-.header-menu {
+.header__menu {
     font-size: 18px;
+}
+
+.header__links-list {
     display: flex;
     gap: 32px;
     list-style: circle;
 }
 
-.header-menu-item {
-    
+.header__links-list-item_no-bullit {
+    list-style: none;
 }
 
-.header-menu-item-link {}
+.header__links-list-item {
+    text-underline-offset: 4px;
+}
 
-.header-menu-item-link.active {}
+.header__link.header__link_active {
+    text-decoration: none;
+}
 
-.logo {
+.header__logo {
     width: 148px;
 }
 
@@ -33,7 +40,7 @@
     align-items: start;
 }
 
-.header-address {
+.header__address {
     justify-self:end;
 }
 
