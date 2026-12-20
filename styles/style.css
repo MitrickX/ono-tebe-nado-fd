@@ -237,18 +237,20 @@
     padding: 0 50px 82px;
 }
 
-.footer-menu {}
+.footer__menu {}
 
-.footer-menu-item {}
+.footer__menu-list {}
 
-.footer-menu-item-link {}
+.footer__menu-list-item {}
 
-.footer-menu-item-link.active {}
+.footer__menu-link {}
 
-.socials {}
+.footer__menu-link_active {}
 
-.socials-items {}
+.footer__social-list {}
 
-.socials-item {}
+.footer__social-list-item {}
 
-.socials-icon {}
+.footer__social-link {}
+
+.footer__social-icon {}
