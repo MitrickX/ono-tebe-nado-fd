@@ -198,13 +198,15 @@
     margin: 120px 24px 0;
 }
 
-.about-logo {}
+.about__column {}
 
-.about-content {}
+.about__logo {}
 
-.about-title {}
+.about__logo-image {}
 
-.about-text {}
+.about__title {}
+
+.about__text {}
 
 .footer {
     margin-top: 180px;
