@@ -28,7 +28,11 @@
 }
 
 .header__logo {
-    width: 148px;
+    width: 136px;
+}
+
+.header__logo-image {
+    display: block;
 }
 
 .address {
